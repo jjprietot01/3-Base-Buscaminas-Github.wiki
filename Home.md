@@ -1,5 +1,3 @@
-## HOME
-
 # Buscaminas de Juan José Prieto Talavero
 
 * **Fecha:** 21/11/2020
