@@ -3,4 +3,4 @@
 * **Fecha:** 21/11/2020
 * **Curso:** 2019-2020
 
-![](https://drive.google.com/file/d/1V4pJpQ1Kdt083_R_mQcRiDoRiqbUVXow/view?usp=sharing)
+![](https://gyazo.com/af9af9bf200afc017f6ceefc045e746a)
