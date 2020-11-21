@@ -7,3 +7,4 @@
 
 # Contenidos de la wiki del buscaminas
 * [Manual de usuario](https://github.com/jjprietot01/3-Base-Buscaminas-Github/wiki/Manual-de-usuario)
+* [Manual de instalacion](https://github.com/jjprietot01/3-Base-Buscaminas-Github/wiki/Manual-de-instalaci%C3%B3n)
