@@ -3,4 +3,4 @@
 * **Fecha:** 21/11/2020
 * **Curso:** 2019-2020
 
-![](https://gyazo.com/af9af9bf200afc017f6ceefc045e746a)
+![](https://github.com/jjprietot01/3-Base-Buscaminas-Github/blob/master/buscaminas.png)
